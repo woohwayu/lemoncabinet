@@ -1,0 +1,17 @@
+import { fileURLToPath, URL } from 'node:url';
+
+import react from '@vitejs/plugin-react';
+import { defineConfig } from 'vite';
+
+// https://vite.dev/config/
+export default defineConfig({
+  plugins: [react()],
+
+  resolve: {
+    alias: {
+      '@lemoncabinet/react': fileURLToPath(
+        new URL('../../packages/react/src/index.ts', import.meta.url),
+      ),
+    },
+  },
+});

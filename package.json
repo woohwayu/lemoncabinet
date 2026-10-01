@@ -1,0 +1,19 @@
+{
+  "name": "lemoncabinet",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Lemon Cabinet monorepo",
+  "scripts": {
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "pnpm -r --if-present test",
+    "build": "pnpm -r --if-present build",
+    "check": "pnpm typecheck && pnpm test && pnpm build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.10.0",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}

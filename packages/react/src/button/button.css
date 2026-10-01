@@ -1,0 +1,48 @@
+.lc-button {
+  border: 0;
+  border-radius: var(--lc-radius-md);
+
+  font-family: inherit;
+  font-weight: var(--lc-font-weight-medium);
+
+  cursor: pointer;
+}
+
+.lc-button[data-size='sm'] {
+  padding: var(--lc-spacing-1) var(--lc-spacing-3);
+
+  font-size: var(--lc-font-size-sm);
+  line-height: var(--lc-line-height-sm);
+}
+
+.lc-button[data-size='md'] {
+  padding: var(--lc-spacing-2) var(--lc-spacing-4);
+
+  font-size: var(--lc-font-size-md);
+  line-height: var(--lc-line-height-md);
+}
+
+.lc-button[data-variant='primary'] {
+  color: var(--lc-color-text-inverse);
+  background-color: var(--lc-color-action-primary);
+}
+
+.lc-button[data-variant='primary']:hover {
+  background-color: var(--lc-color-action-primary-hover);
+}
+
+.lc-button[data-variant='secondary'] {
+  color: var(--lc-color-text-primary);
+  background-color: var(--lc-color-background-subtle);
+  border: 1px solid var(--lc-color-border-default);
+}
+
+.lc-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.lc-button:focus-visible {
+  outline: 2px solid var(--lc-color-focus-ring);
+  outline-offset: 2px;
+}
