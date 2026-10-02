@@ -1,3 +1,9 @@
 packages:
   - 'apps/*'
   - 'packages/*'
+
+minimumReleaseAgeExclude:
+  - '@csstools/css-calc'
+  - '@csstools/css-color-parser'
+  - '@csstools/css-parser-algorithms'
+  - '@csstools/css-syntax-patches-for-csstree'

@@ -20,7 +20,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "packageManager": "pnpm@10.10.0",
+  "packageManager": "pnpm@12.8.1",
   "dependencies": {
     "@lemoncabinet/tokens": "workspace:*"
   },
