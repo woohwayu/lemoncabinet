@@ -1,4 +1,4 @@
-import "./button.css";
+import "./button.scss";
 
 import type { ComponentProps } from "react";
 
@@ -23,7 +23,19 @@ export function Button({
   type = "button",
   children,
   className,
+  ref,
   ...props
 }: ButtonProps) {
-  return <button type={type} className={cn('lc-button', className)} data-variant={variant} data-size={size} {...props}>{children}</button>;
+  return (
+    <button
+      ref={ref}
+      type={type}
+      className={cn("lc-button", className)}
+      data-variant={variant}
+      data-size={size}
+      {...props}
+    >
+      {children}
+    </button>
+  );
 }

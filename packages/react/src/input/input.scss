@@ -1,0 +1,44 @@
+.lc-input {
+  box-sizing: border-box;
+  width: 100%;
+  border: 1px solid var(--lc-color-border-default);
+  border-radius: var(--lc-radius-md);
+  color: var(--lc-color-text-primary);
+  background-color: var(--lc-color-background-default);
+  font-family: inherit;
+  transition:
+    border-color 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.lc-input::placeholder {
+  color: var(--lc-color-text-secondary);
+}
+
+.lc-input[data-size='sm'] {
+  height: 32px;
+  padding: 0 var(--lc-spacing-3);
+  font-size: var(--lc-font-size-sm);
+  line-height: var(--lc-line-height-sm);
+}
+
+.lc-input[data-size='md'] {
+  height: 40px;
+  padding: 0 var(--lc-spacing-4);
+  font-size: var(--lc-font-size-md);
+  line-height: var(--lc-line-height-md);
+}
+
+.lc-input:focus-visible {
+  outline: 2px solid var(--lc-color-focus-ring);
+  outline-offset: 2px;
+}
+
+.lc-input[aria-invalid='true'] {
+  border-color: var(--lc-color-action-danger);
+}
+
+.lc-input:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}

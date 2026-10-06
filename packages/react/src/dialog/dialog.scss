@@ -1,0 +1,45 @@
+.lc-dialog {
+  &__overlay {
+    position: fixed;
+    inset: 0;
+    background: rgb(0 0 0 / 40%);
+  }
+
+  &__content {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+
+    box-sizing: border-box;
+    width: min(calc(100vw - var(--lc-spacing-6)), 480px);
+    max-height: calc(100vh - var(--lc-spacing-6));
+    overflow-y: auto;
+
+    padding: var(--lc-spacing-6);
+
+    border-radius: var(--lc-radius-lg);
+
+    background-color: var(--lc-color-background-default);
+
+    transform: translate(-50%, -50%);
+  }
+
+  &__title {
+    margin: 0;
+
+    color: var(--lc-color-text-primary);
+
+    font-size: var(--lc-font-size-md);
+    font-weight: var(--lc-font-weight-semibold);
+    line-height: var(--lc-line-height-md);
+  }
+
+  &__description {
+    margin: var(--lc-spacing-2) 0 0;
+
+    color: var(--lc-color-text-secondary);
+
+    font-size: var(--lc-font-size-sm);
+    line-height: var(--lc-line-height-sm);
+  }
+}

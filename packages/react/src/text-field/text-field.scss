@@ -1,0 +1,31 @@
+.lc-text-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--lc-spacing-1);
+
+  &__label {
+    color: var(--lc-color-text-primary);
+    font-size: var(--lc-font-size-sm);
+    font-weight: var(--lc-font-weight-medium);
+    line-height: var(--lc-line-height-sm);
+  }
+
+  &__description {
+    margin: 0;
+    color: var(--lc-color-text-secondary);
+    font-size: var(--lc-font-size-sm);
+    line-height: var(--lc-line-height-sm);
+  }
+
+  &__error {
+    margin: 0;
+    color: var(--lc-color-action-danger);
+    font-size: var(--lc-font-size-sm);
+    line-height: var(--lc-line-height-sm);
+  }
+
+  &__required {
+    margin-left: var(--lc-spacing-1);
+    color: var(--lc-color-action-danger);
+  }
+}

@@ -1,0 +1,105 @@
+.lc-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--lc-spacing-2);
+  cursor: pointer;
+
+  &__input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  &__track {
+    position: relative;
+    flex: 0 0 auto;
+    box-sizing: border-box;
+    border-radius: var(--lc-radius-full);
+    background-color: var(--lc-color-border-default);
+    transition: background-color 150ms ease;
+  }
+
+  &__thumb {
+    position: absolute;
+    top: 50%;
+    left: 2px;
+    border-radius: var(--lc-radius-full);
+    background-color: var(--lc-color-background-default);
+    transform: translateY(-50%);
+    transition: transform 150ms ease;
+  }
+
+  &__label {
+    color: var(--lc-color-text-primary);
+  }
+
+  &[data-size='sm'] {
+    .lc-switch__track {
+      width: 32px;
+      height: 18px;
+    }
+
+    .lc-switch__thumb {
+      width: 14px;
+      height: 14px;
+    }
+
+    .lc-switch__label {
+      font-size: var(--lc-font-size-sm);
+      line-height: var(--lc-line-height-sm);
+    }
+  }
+
+  &[data-size='md'] {
+    .lc-switch__track {
+      width: 40px;
+      height: 22px;
+    }
+
+    .lc-switch__thumb {
+      width: 18px;
+      height: 18px;
+    }
+
+    .lc-switch__label {
+      font-size: var(--lc-font-size-md);
+      line-height: var(--lc-line-height-md);
+    }
+  }
+
+  &__input:checked + &__track {
+    background-color: var(--lc-color-action-primary);
+  }
+
+  &[data-size='sm'] {
+    .lc-switch__input:checked + .lc-switch__track {
+      .lc-switch__thumb {
+        transform: translate(14px, -50%);
+      }
+    }
+  }
+
+  &[data-size='md'] {
+    .lc-switch__input:checked + .lc-switch__track {
+      .lc-switch__thumb {
+        transform: translate(18px, -50%);
+      }
+    }
+  }
+
+  &__input:focus-visible + &__track {
+    outline: 2px solid var(--lc-color-focus-ring);
+    outline-offset: 2px;
+  }
+
+  &:has(&__input:disabled) {
+    cursor: not-allowed;
+    opacity: 0.5;
+  }
+}
