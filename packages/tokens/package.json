@@ -2,8 +2,10 @@
   "name": "@lemoncabinet/tokens",
   "version": "0.1.0",
   "description": "Design tokens for Lemon Cabinet",
-  "main": "index.js",
   "type": "module",
+  "files": [
+    "dist"
+  ],
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
