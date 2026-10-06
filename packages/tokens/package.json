@@ -17,8 +17,13 @@
     "typecheck": "tsc --noEmit",
     "build": "tsc && node scripts/generate-css.mjs"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "design-system",
+    "design-tokens",
+    "tokens",
+    "lemoncabinet"
+  ],
+  "author": "LemonCabinet",
   "license": "ISC",
   "packageManager": "pnpm@12.8.1"
 }

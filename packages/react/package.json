@@ -25,8 +25,13 @@
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "react",
+    "ui",
+    "components",
+    "design-system",
+    "lemoncabinet"
+  ],
   "license": "ISC",
   "dependencies": {
     "@lemoncabinet/tokens": "workspace:*",
