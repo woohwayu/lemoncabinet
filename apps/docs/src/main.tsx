@@ -1,7 +1,7 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 
-import "@lemoncabinet/tokens/tokens.css";
+import "@lemoncabinet-ui/tokens/tokens.css";
 
 import App from './App.tsx';
 

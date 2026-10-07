@@ -9,7 +9,7 @@ export default defineConfig({
 
   resolve: {
     alias: {
-      '@lemoncabinet/react': fileURLToPath(
+      '@lemoncabinet-ui/react': fileURLToPath(
         new URL('../../packages/react/src/index.ts', import.meta.url),
       ),
     },

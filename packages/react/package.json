@@ -1,5 +1,5 @@
 {
-  "name": "@lemoncabinet/react",
+  "name": "@lemoncabinet-ui/react",
   "version": "0.1.0",
   "description": "React components for Lemon Cabinet",
   "type": "module",
@@ -34,7 +34,7 @@
   ],
   "license": "ISC",
   "dependencies": {
-    "@lemoncabinet/tokens": "workspace:*",
+    "@lemoncabinet-ui/tokens": "workspace:*",
     "@radix-ui/react-dialog": "^1.1.23"
   },
   "devDependencies": {

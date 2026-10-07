@@ -1,4 +1,4 @@
-import { Button } from "@lemoncabinet/react";
+import { Button } from "@lemoncabinet-ui/react";
 
 function App() {
   return (

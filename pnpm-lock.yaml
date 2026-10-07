@@ -175,10 +175,10 @@ importers:
 
   apps/docs:
     dependencies:
-      '@lemoncabinet/react':
+      '@lemoncabinet-ui/react':
         specifier: workspace:*
         version: link:../../packages/react
-      '@lemoncabinet/tokens':
+      '@lemoncabinet-ui/tokens':
         specifier: workspace:*
         version: link:../../packages/tokens
       react:
@@ -227,7 +227,7 @@ importers:
 
   packages/react:
     dependencies:
-      '@lemoncabinet/tokens':
+      '@lemoncabinet-ui/tokens':
         specifier: workspace:*
         version: link:../tokens
       '@radix-ui/react-dialog':

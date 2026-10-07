@@ -1,5 +1,5 @@
 {
-  "name": "@lemoncabinet/tokens",
+  "name": "@lemoncabinet-ui/tokens",
   "version": "0.1.0",
   "description": "Design tokens for Lemon Cabinet",
   "type": "module",

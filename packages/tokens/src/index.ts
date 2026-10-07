@@ -1,4 +1,4 @@
-export const packageName = '@lemoncabinet/tokens';
+export const packageName = '@lemoncabinet-ui/tokens';
 
 export { primitiveColors } from './color.js';
 export { radius } from './radius.js';

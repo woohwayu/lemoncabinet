@@ -1,4 +1,4 @@
-import "@lemoncabinet/tokens/tokens.css";
+import "@lemoncabinet-ui/tokens/tokens.css";
 import type { Preview } from '@storybook/react-vite';
 
 const preview: Preview = {
