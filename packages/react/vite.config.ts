@@ -16,10 +16,16 @@ export default defineConfig({
       entry: 'src/index.ts',
       formats: ['es'],
       fileName: 'index',
+      cssFileName: 'index',
     },
 
     rollupOptions: {
-      external: ['react', 'react/jsx-runtime', '@radix-ui/react-dialog'],
+      external: [
+        /^react(?:\/.*)?$/,
+        /^react-dom(?:\/.*)?$/,
+        /^@radix-ui\/react-dialog(?:\/.*)?$/,
+        /^@radix-ui\/react-select(?:\/.*)?$/,
+      ],
     },
   },
 });

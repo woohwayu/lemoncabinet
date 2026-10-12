@@ -31,6 +31,7 @@
 
   &[data-size='sm'] {
     .lc-radio__control {
+      --lc-radio-dot-size: 6px;
       width: 16px;
       height: 16px;
     }
@@ -60,7 +61,11 @@
   &__input:checked + &__control::after {
     content: '';
     position: absolute;
-    inset: 25%;
+    top: 50%;
+    left: 50%;
+    width: var(--lc-radio-dot-size, 8px);
+    height: var(--lc-radio-dot-size, 8px);
+    transform: translate(-50%, -50%);
     border-radius: var(--lc-radius-full);
     background-color: var(--lc-color-action-primary);
   }
