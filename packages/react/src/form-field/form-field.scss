@@ -1,0 +1,26 @@
+.lc-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--lc-spacing-2);
+
+  &__label {
+    color: var(--lc-color-text-primary);
+    font-size: var(--lc-font-size-sm);
+    font-weight: 500;
+    line-height: 1.4;
+  }
+
+  &__description {
+    margin: 0;
+    color: var(--lc-color-text-secondary);
+    font-size: var(--lc-font-size-sm);
+    line-height: 1.5;
+  }
+
+  &__message {
+    margin: 0;
+    color: var(--lc-color-action-danger);
+    font-size: var(--lc-font-size-sm);
+    line-height: 1.5;
+  }
+}
